@@ -1,0 +1,10 @@
+[project]
+name = "campus-grade-tracker"
+version = "0.1.0"
+description = "Track German-scale course grades and weighted GPA."
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
